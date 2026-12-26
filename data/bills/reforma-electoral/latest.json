@@ -401,6 +401,11 @@
       "quote": null,
       "sources": [
         {
+          "title": "Rumbo a 2027: cómo se mueve cada dirigente en la política de San Francisco - Radio Estación 102.5",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYXJJWkRMZHQ1TzNZR1N6M2daZGUzZjlxb09DTlNUcXdpdThQdzhlekVUTWpTaHczZE1qRXZMYXNsRG5lMWoyYmRFdFhXS0trelRTLWtwenJiMVY0aXprZzdJNGNydzhhRGlYNU1zczFHREtmU3dzRmdWLWFHMFRlS3hyVmdrMXdoR2RjNTJLSTNPd3JEX2gwSTFVczBNRzItYjQ0eElWUVJVSms?oc=5",
+          "source": "Radio Estación 102.5"
+        },
+        {
           "title": "Uno por uno: cómo votaron los diputados la Reforma Electoral que suspende las PASO - Diario El Día de La Plata",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFhPR0J3YXdOelR6ZVg4WHJGenMyWmVoMlNXeDl4RTU0YlVscGI5cUpXRVNiLUdZY3F5aEFhMmxUN3dMWXBQQlJON044ZmZZZHM5b1E4MjlfaWNjUzZZTTR6WFFTLVR0bFJCWHhldlpJRVBfWkt2d1drQUdMRHhxTkM3eGRIWHNSdGZKbXlONklMbVVsZDNHaks0N2tFcTd2djR1ZUhhSjJKbGNQMjZzckFfYmRyUThJU0xLUmQwYzl3S0EwMTVzSUhqalc2clZoQV9hMThXX0U2NDhGWDFPdWppUjVDTElGU2c?oc=5",
           "source": "Diario El Día de La Plata"
@@ -413,11 +418,6 @@
         {
           "title": "Matías Declemente asumió la conducción de la JP San Justo - Radio Estación 102.5",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2pIVjlqYWpHdEdpOEd2THlWNHZhSmVwX0w4dE5oNmZmeTNJR1c2LThRVFZoR3QtcHVqVVV0RTJGS3FGdzVFWDd4bi05aWo5blV0UmRXaHFZNEl4eFY4aXR1M09hUTBqaUd5Z2VpR1dkLU1NSzFBQW5PS1BtYzc0MWRWWW85T1hjeEs2YmFCYkRXUnZ6Tmc?oc=5",
-          "source": "Radio Estación 102.5"
-        },
-        {
-          "title": "García Aresca fue hospitalizado en San Francisco: está en buen estado - Radio Estación 102.5",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORm12WFE1S2U0UDBPbmhVenRPQ1dpUGw1bF9EZldFdVEzSkdZaVBUY1FtSlFMTU56cThhTGxWRHBKdWF5ckNKRFpHYTMyMzNldngyYWhHUEVHUzZmSVp0aFZ0MmdPWDdlSHRKUU5nYlR6OWNYclFRMXdVVlZQNFpJWUp3UGh1VFVka1hBVVNqVHNxelFGTVBrc1FTeTFMa1dQN1ZJWF9UeVlWWlRhR3AybElaNA?oc=5",
           "source": "Radio Estación 102.5"
         },
         {
@@ -644,9 +644,9 @@
           "source": "Radio Nacional Rock"
         },
         {
-          "title": "Misiones: con apoyo de la Casa Rosada, los libertarios buscan derogar la Ley de Lemas en la provincia - La Nación",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLVdsZzRNNUpjaUlZT3Z0TVQ5Ti1wVGhlNmhkNTVWd3B1ZGN0X2pJaUxUcV9vRFFhd21iaUJzTW1zNTZlQ1NEa0FaQUFmU3pJQ3czMGY5dWhMOUlLQkY0bkp1TkIxa2NjRkZ0Y1BSdDJiYjdGZ3lVMXREalFVOXFYc2VBVDg5STFMcjJfZHU3SDJxTkZrTzRnYkc3SmJpLUVRSzZJRVBMX2R1QTZBUlNxbUhNT1ViU1BaUXNidnlBVWxlU012ZlVtQmQyWi1sYUc2QVBqY2VzM25tWEVTaVltT1JhYw?oc=5",
-          "source": "La Nación"
+          "title": "El sistema electoral y los partidos políticos bajo la lupa de la sociedad civil - ANF Agencia de Noticias Fides Bolivia",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFZZRFdOTmpmQnR0anpLZnMxOFdzVVBFNWxfblN1MHpVWHNJOEdUOG1peG5nTmQxRU9GUGlHcTNoaGQyT1VXdU1DWHZOWFRneXQwc1o1V0NfMW0zV09BMTZmNlpOYlJGNlNYZk5qYXZwLTh1a2VFWDZiWkEzYi1odUthZ2liMlVGVEc1YWp1dzFCQVQ1UFR2eWNhY3A0ZHhfdTQtWmtoTGh6M1RkVlZQWVBRRQ?oc=5",
+          "source": "ANF Agencia de Noticias Fides Bolivia"
         },
         {
           "title": "¿Cómo votaron los diputados cordobeses la suspensión de las PASO? - Página|12",
@@ -696,14 +696,14 @@
           "source": "Perfil"
         },
         {
-          "title": "Esteban Paulón cuestionó la reforma electoral y sostuvo que el oficialismo pretende ganar tiempo y dividir a la oposición - Radio del Plata",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMmhrdGZIbllrWWRqMGktdEZTVlVEMEFiLWhjOEFjTWRob0FIdUU1ZWdKQVFjOTJGVlU3MHl1Y3pDZkJQTnBYOEx4azN0TTFHUC14YXNsQXV3MzlySjlkcXpzejRVMUZrQkdzQnM5UHdXV2xQYWcxZW5JNGVPZEVzYmpKbWkwOGxtNklPWWtCV0lLQWU2RlE3YnZjVE9WOGNtdXg5RmRWUFF5ZFhOTEdVSXlyYnNKQTVzc1ZWUVJDeDVRbDdmZEo3N2h6Q1NNWmw4NmZFdEJBa3pSb1U5Wmc?oc=5",
-          "source": "Radio del Plata"
-        },
-        {
           "title": "Esteban Paulón, sobre la Ley de Soberanía : “Es una entrega total” - Página|12",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWpGdk5BTHVNWGtVajc1X1hVbHF2dENGQk1wSHA0MTl2UzluYkpXdk9URzFjcnhzSjFTejVyeUdmbk9UYWpwLVFaWnRlR25URFBMWWxWdkFoMWIyY2V4LTNBUG84OWNFUnRxaENEMDF3bXVva1BBWWlpdGl6WVJNbTNxUTZLZjNjeTJzOExWRHhKaGFkQTVhRW93NlFkLXM2a3ZN?oc=5",
           "source": "Página|12"
+        },
+        {
+          "title": "Esteban Paulón cuestionó la reforma electoral y sostuvo que el oficialismo pretende ganar tiempo y dividir a la oposición - Radio del Plata",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMmhrdGZIbllrWWRqMGktdEZTVlVEMEFiLWhjOEFjTWRob0FIdUU1ZWdKQVFjOTJGVlU3MHl1Y3pDZkJQTnBYOEx4azN0TTFHUC14YXNsQXV3MzlySjlkcXpzejRVMUZrQkdzQnM5UHdXV2xQYWcxZW5JNGVPZEVzYmpKbWkwOGxtNklPWWtCV0lLQWU2RlE3YnZjVE9WOGNtdXg5RmRWUFF5ZFhOTEdVSXlyYnNKQTVzc1ZWUVJDeDVRbDdmZEo3N2h6Q1NNWmw4NmZFdEJBa3pSb1U5Wmc?oc=5",
+          "source": "Radio del Plata"
         },
         {
           "title": "¿Cómo votaron los diputados cordobeses la suspensión de las PASO? - Página|12",
@@ -815,9 +815,9 @@
           "source": "Diario El Día de La Plata"
         },
         {
-          "title": "El Gobierno consiguió dictamen en diputados para sesionar la Reforma Electoral - El Marplatense",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc0FNeWFYS1VEbG5wVGNsY3BZTlhNSlZyeTFFaVp4bWNxbVdoSldvZ1RnelRmUXpYaG9WaEdEbUVnU1VtbXVYS2llZnp2TXd0bFJaOTBkMkU5Ry13N01UaXhMVF9hemxvU0FISWhLMVVHNkJLLUdaZnhqWXJGYnlsRHdZUXhRb3diSjB5Q1MweTY5Um1EaHQyOEVpaFhuQnlibjh1bmpjWVJwZlhS?oc=5",
-          "source": "El Marplatense"
+          "title": "Pullaro cerró con el socialismo la reforma electoral y puede llevar hasta tres vices - La Política Online",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMW45WjdncmlCU3hEcFlJazh3eFlnOEZBdW5rX0Q4OUdpTnA4Wm1jM0VvRkl6VzVhYU9Ua0NDUnRQM3Nma3owWWVSejlSNUwycElSZTlRU3hrekFHVkVzdS1IeUEtejZqRFBJTU95aWZhS1BVWThtcG9WNkZMRWphTkd4NGQ2YVZuRVZFV3N2eThQWnBsLWVIeXhELU1UMlE4UUdCYUFWaUNob18wX3BfLVJLeXB4TEVVSy1nQ2RvenhMckNYMFHSAcgBQVVfeXFMTU1NdmVEUmFEcENkZVRIVm8xd2YzdVpjWlJvY3BTbFloaGp3ZkZPY09scDNXTmxzTGItWkRVaVJJZGVBWWF6dXYzeWdOMEREYTV5QTN0WnZKNmJMY0RoV1ZHTzFyZjlJd2ZGa184TkhjeUpkRGhfdnhpZzdQdm9DZ0NFTW51NDQyVllsSmhJSjhPWjgtMmNBb3lkdnc1ekp3TFJNSFpIcUhEYjFQb2pFclUtcTdrMzRDSTdsTVVGR3dyZzNnQnFGZEY?oc=5",
+          "source": "La Política Online"
         },
         {
           "title": "¿Cómo votaron los diputados cordobeses la suspensión de las PASO? - Página|12",
@@ -857,6 +857,26 @@
       "quote": null,
       "sources": [
         {
+          "title": "Bajo palabra. Con Schiaretti como protagonista, se reactivó la marca “Hacemos” - La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzJpVm1UdlZscW81ZXFudzdXY0FoQXBKX05mU1B3VzFXdnBXOURjUmhqSGV3X3RXRWNORE11NFlDVFFQUTQzMmttcmp3SmxDdUJISzlDTmlqT3BnT1Q1XzhXOEdyWEVZNTdMZXh6UFdkM3RJNUM2ZGRvajlESUVDWHpEM05SczQwbWhTY24yWWhxcElmdGNSenl2aXVjVGM?oc=5",
+          "source": "La Voz del Interior"
+        },
+        {
+          "title": "Punto por punto: qué cambia con la reforma electoral de Martín Llaryora que da más juego a los intendentes - Letra P",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnBnYUlHc0YyVjdPYVNCSjRUd3RMb1Y5UXlTT1pIVlF4TjZFV3hpU21UMnpfaWp0WGpnNTVCUjY1TXFSSkpjYkJaTWxRWGFQSHhoUnphQVhEQzBEYjlaSENEcDJSVWNuMjFpT1pxaUl3Mk16a3pLdEdrd0hacUQ3TzB4VEREbXZDbkhPcGd6bEJ1WngtZ1BDc1p5WkJFMXdTUmFBMVNvS0kyQjJhejAyOEV5RVJXOE8zSGlqblpPTGNHdnd2WU1GdE5xOHEzUHcyWEHSAdcBQVVfeXFMTkNLTkZwTFVyc2RMcmZoaFFEMjBaUm1KV05sZ3FDZDhJT1FNbWRZdUJMT3Y2aGJkUWZxQmF5dGJlMFVVVTRwVFZBQlhmX2I2QUoxRmlTQWktX2hlNWRLX3h5dG51RXhfU1cxN3g0dElPWGY2dTd5OVhMLXZMczVtbVRSeUdKdVNNcVRZWUNubVAzOWJ6dUNiRHN6MTlaYlJrcERhc0ctNUo0bGZCODB3MDJ3NklOQVR0a1ZiLUhoMDd1ZkNldHRsY0xtMC1XZEtKOHJtdFYyYjA?oc=5",
+          "source": "Letra P"
+        },
+        {
+          "title": "Uno por uno: cómo votaron los diputados cordobeses la suspensión de las PASO y la Ley Malvinas - Perfil",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbk1YNllLWnNLd0dwb2FQVGthd1VlRXZwMThvTFJHNWxHRnFLM29OWFJac01IeGJmY3ZuaG1kaWY5NDgtaGpQYl9nVHBBV0l6bnRUZEJiSHFSVGYtSmQwaFJ2VmI3cUdrYUFaZG5xN1R3aTViZVVXZmV0YThMZTNwQ0lzWmU4X0JDcXlubi0tYndVTk1TWDlHY3RtTkhpckhNY0ptRjd6b0lUUlJqYUptdGotb0FpQmNFMjdMZng1V3pZcmg4bXZyWVNWR0dGcE13ejc0?oc=5",
+          "source": "Perfil"
+        },
+        {
+          "title": "Legislatura. De la reforma a la contrarreforma electoral en Córdoba - La Voz del Interior",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclZJRmN0WUZKTUFhMnVkXzFHb25QbWljY3djUVB1ZmM1aGdYbllmMDZ3bjg4T29yNWNHQnBKeGR5aWkxYVVROENWU09kYmhFTDgyVEwyRUE4dk9DM0RocEJuQ3Y4dFVRbXhvQk1oRFdEMWFwa3B0SUQwZUR1TUFlOXMwWkd2V1h1Ymg3eG12bFpNT1lIZ2x3?oc=5",
+          "source": "La Voz del Interior"
+        },
+        {
           "title": "¿Cómo votaron los diputados cordobeses la suspensión de las PASO? - Página|12",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUZ2M05GWXdhcURxbExzdlhtLUhnUHd0eFZ2WW9OSjBSY2sxWXVTNzY3bkFUeEgxc3Z4ZFB2eGZNcy1wcEtiRDMxdkE5V2Vpb2lOZ1RyZHI5Qy00LVNMOTVtdXhWN0JnRFZXdnlWOV9vcml5QmdnRnEwN2JKWEtyUWljT2pPTG5PMmxSUTlHRkFiQlBIdHUyejhFc1dfOFZCR1NIQzJB?oc=5",
           "source": "Página|12"
@@ -893,6 +913,26 @@
       "confidence": 0.0,
       "quote": null,
       "sources": [
+        {
+          "title": "Córdoba: Facundo Torres Lima encabeza la ofensiva oficialista por la reforma electoral - Sumario Noticias",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejdnaUo4TUxscEczZmRzSDlfN0Zoc2dnOU41cjY4MTQ1UngyeHowVVhZeFhZQjBaRU90VlFpOHlndVFOOG5sZ1NYaUZrc2I5NWU2eGo2S3c5bmNJNDE4Z1c2OURJd3I1YWNPZzJyV2tvTERleEQyVUVyT2U2SWdVaUtZOENXTFhVbGpIT0tzWmdKV3dBQWRDQUFJaVRWMGtNWkEzRkN5ZUpPclp0d0xaU3FoYV82eF96T0dJM1FZTkhkMDg?oc=5",
+          "source": "Sumario Noticias"
+        },
+        {
+          "title": "“Acá están hablando los intendentes”: Torres reivindicó el respaldo municipal a los cambios electorales - Perfil",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQWVaSjdpcEtjSGNLckJMUzBRUjFoODlaWnlRU05yVmZQNEJXanBtcG03QXF3RXVBcEJscWRHb3dkeWJYLXRHTGpSWnktdUZRN05vYkpSc0lmU012VFRwRngyUnZLb3RfNEVKZDRqdXVwVERnQXpoVDBpeXVSd3p6Nm04RG5DMmxVWUhFX1RZenhjeUt6LVRYQUJJZWpVV0dBSGM0UUJHUTR4eXdQRjRGc0R3cmFUT1h6Z0hfdHJnTFd3NXA1NW1TS2hacGVYQzV6M3BHRDJTWmlzcktv?oc=5",
+          "source": "Perfil"
+        },
+        {
+          "title": "Ignacio Torres afirmó que “sería absurdo” estar en contra de suspender las PASO y reclamó “no dilatar” el debate - Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN0hkbkxkTzh5d3p0bG9ub1JGTFlHSWZ6T09CV1RRUktmWWV4V3Rxc0drR2Z2bFZkVmVIR0FkNlJ1Yy1vNk92MDlYdl9GXzhUcnotbjEtYTVJcllabVJ3cXpUNzdaYnQzSHl2dDdaaHAwU3lfNkhJbFMtem1jN0h1R282NG5Jakx6MllIbWt2U0NGaTRDQkxQMzVfN19YZ3hDN2lPRHR5eFh3MHJEUzRDTUhFeXJwTVI1OXVNUUhYeVVadURncXJkRmpKbHBjX2lpa3ZGa2FyV2x4b0QwUk9QRHFsQlk4WmfSAYICQVVfeXFMT2xHeFBSQ0ZWQUVJeURLVVRCOWlzb1BxdVhKTlhfQi1NN093WThEdVFhbE1MUXR5TWpDeUxjb2hRSVM0Wm9fQy1LNk5CUklRcVlfUm9IOW4wY211OVFySm51ZUhxYTd3OEl1Ry1wNm15NTBIWVNvanFRejB6NVNSaU1kLTJYWlJpeWpLX3hpQVk2OUVRdUxtSmJRMU9fVGlZaDVqc2Y4eGFBUjdDRFpmeVdlTkpWbFFMb2cxdktQZGVBNzVxbVBPWkxlc1ZzQUQtQTBKUDNMRy1sN2ZKb1h3VnQwWklqOGVQTnRNOFVLR2xDU04zY3M2R2ZzdVBycTA5aFFn?oc=5",
+          "source": "Infobae"
+        },
+        {
+          "title": "Torres respaldó la reforma electoral que promueve Nación y ratificó que Despierta Chubut competirá con identidad propia - Canal 12 Web",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYzUyeFNOd0kyRlBUcnlWX1N0Z01NOUFoblB3ekkzQTVjTDlfOU12VWRfNUx6NXJTV1l6NWFOZlBmQWZkaENpU0pqS0NCdHhsT21lcUMwME9VRHhqRWpHOWRBbU9wazVwbmQ3dFR4bkwwaDZkXzNrLWhUZ19XWXNjM20tZVdtcTNJVlE1THFEY0ZnUG53Z1ZWSTNsTmVBTEw0dFl5cGItQXFBY0tNRWdhdUVreV9HcHNCNlBiT2tZMUFGM2ViRVlUUjc1WGpZNVQ4VHRfdGs4Z0s0OWM?oc=5",
+          "source": "Canal 12 Web"
+        },
         {
           "title": "¿Cómo votaron los diputados cordobeses la suspensión de las PASO? - Página|12",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUZ2M05GWXdhcURxbExzdlhtLUhnUHd0eFZ2WW9OSjBSY2sxWXVTNzY3bkFUeEgxc3Z4ZFB2eGZNcy1wcEtiRDMxdkE5V2Vpb2lOZ1RyZHI5Qy00LVNMOTVtdXhWN0JnRFZXdnlWOV9vcml5QmdnRnEwN2JKWEtyUWljT2pPTG5PMmxSUTlHRkFiQlBIdHUyejhFc1dfOFZCR1NIQzJB?oc=5",
@@ -964,16 +1004,6 @@
           "title": "Diputados sesionará con proyectos sobre Reforma Electoral, Malvinas y Biocombustibles - Radio Nacional Rock",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1MzUUdKczhPcUhXcktqeUFwakdBclNZU01oZ2lqMHJaTWprcHJCemRsRDA4SER1SDliVDM4RG00LVROQVhldjZ4Uk85cEYxa3ZwZm1JV3hSNTRFcFV4OHJlYmNxNTVmeUk5VEQxaWlvdG1uZDgyMXNnU2FaR3RjdkM0MTdhRTBCeU9kZWdHMTFyRmNUcnRJRXV4cXViSGN0Z1hZT2U1VkpxLWI0WTBXNkNKMkhpOW43OXc?oc=5",
           "source": "Radio Nacional Rock"
-        },
-        {
-          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
-          "source": "EL PAÍS"
-        },
-        {
-          "title": "Reforma electoral en Argentina: reglas de juego al paso - la diaria",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDZCWVV6UzZFLUl5Y1Y5NmxtNVZvWjhlcGF1LXNhY3VuZnd1WEhVcHFUMFFtdlV0aDZTbXEzLXBYSzdDLTNzaWdEdThqalc2SkdQRkhYMW1sT2hJU2hGZGR3UnRoOWhoSlpHMG8zbHU0YVdxSlJEaEFuQlFBYnpBb093VnZ1c1BsTUR5eVcwN2hISE9ZbGhPdmZTT09qaWV1WThaMNIBtAFBVV95cUxNbExuQnR4V0hiVnJiSFd3UnpvYWJWSW9FcmlaVTZpRFVhZlBaTHA3R3ZFZVp1aEhDMmVKZTRRMG1ueldpRzh2aF9YbVM2ZjdDMUJmRFpmMzZUa2FIeW9kbGtEZU82S244RWU4M3B5NTFVbkNUaWlYWnFhYkNwTmg1VWRwSG44YkpuUzZLLXdqY2VUX013QVhjT2dTbi1WY052am5ZS3hlZHYtU0dlWXBUWEVZSjM?oc=5",
-          "source": "la diaria"
         }
       ],
       "source": null,
@@ -1330,6 +1360,26 @@
       "quote": null,
       "sources": [
         {
+          "title": "Encuentro rumbo a la reforma electoral será este 23 de septiembre - El Potosí",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTkhVRDRfdUYxM0R6UnIyWXJUSmxCNEQ4dlItb28zYVZyMlc2ZEJlVlp3UTM1b1g5bDl4dlh1STRwd2xlRTdXX0FDLUE2Y25vZWx0Q2djUDliNmROdVIzbDltbGMxVWR3eGtISlROUDliSFZLUjFTSnpQQ2pJY1BTRG9VYVZpZXN5aFc2d2RFX29hbGxvMlY1SW9JeW1ScGhoV0pRTmJ4TTQtQQ?oc=5",
+          "source": "El Potosí"
+        },
+        {
+          "title": "Potosí: Proponen blindaje al calendario electoral y tener un padrón fiable - eju.tv",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT1R2OTZUaDVFOVk4N3VKUHo5T1pXcVlFU2hwclNRenhYeXZPS2lGUTFVS0oyWjR6WjdVVXZLaWFITnJuYWo0WHZNMXdrMWhBYW93Z3N3cExScmc3YS1TVzQ5dDRBZEdrNl9mQ25FbWJLOVJwaW9lQm1zaTFFNUl3RkExVzVkTlZVOGtqdGZOQVowU05PMVF3WjVlQnJ3dw?oc=5",
+          "source": "eju.tv"
+        },
+        {
+          "title": "Reforma a constitución en Tlaxcala modificó el calendario electoral: INE - El Sol de México",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQckNuTjdGdm1RV3JKeVhDTmJhQTZWQ25CdXpaZTYwSFdrY1V0V1Bka0tXZ1NYYkJMQTl6TDdfckhRMlJ0Rld5MThEUFY1TDVQUFlaZzFaNG10WFJNYnRaWl9SdUYtSzhjQW1tTkRLSl9DY0hXcUVTdDM5Zng3WHBhOWVTRVRmWWo0SkFTejUzcjhPeVk3S0FyM0hkckF6dkhjb2JLWHdBd29xbngwaEI1cmxrZ3JoVmZkQlkyNUt3?oc=5",
+          "source": "El Sol de México"
+        },
+        {
+          "title": "Cómo votó cada diputado la suspensión de las PASO 2027 - Página|12",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFF6Y0ZfVndDTi1ZMWI0bEloXzdrMVRIbTJseGt2U3ZQUHBVY1lXTnBCeVB5MV9xcGFMS0Y4VnFmRno0UGNOcXg0THhNZXFWOGpWNENYY2FjWERxVWU3TnZ2akR1YnE5MGpaa3RyU2tkS29vTExWMlYwZ0lNbUk5cU54UDVYUVRrUDJEYlBGS0xrU1ExTFZyVjFB?oc=5",
+          "source": "Página|12"
+        },
+        {
           "title": "LLA reparte concesiones en el Congreso para salvar septiembre: desde el IVA a la mandioca hasta Ficha Limpia y el Súper RIGI - Perfil",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY1hheDZ2YTVmMHNCRTlYcEYxS3VlV1M4akIyWVN2cDVxR0NHT1dickhVdVJ1VExuaFRzQ2hFS2M5bXdaa0xCaTQ1dlpCSmR6aUVOZnZhdW5mYTdnbTZLSm1fTWlNcDZYbDF1X01ZbXNaaVczX2xILWlIa05VcDlNNS1HeFN5ZGpCT3d3Y1doM1gxSHRJaGpNVll5NS1Vck92cW4xa0RlS3hTS0JJcWZrQnVhVEplOG1FeXNWTml1VFN1eUNvdGtlRTc3cEJKUHlDWjZwNU91VzVaaV9ieDQ0SlZPOUFXN3MyZnZldlhSN2ctUGVXTnJ5amZyVGN4VE0?oc=5",
           "source": "Perfil"
@@ -1343,6 +1393,16 @@
           "title": "La reforma del Banco Central obtuvo dictamen en Diputados y el oficialismo busca llevarla al recinto el 26 ... - Rosario3",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZTd3d0hhbVRiQ3VoYlEyMjhUdXpOd3Z6enVhY3BMT2diSlp1TUdBN3BRb2U2aVlvQXBxRWFaTi1vVTFMWkZzRzA4ejFEZHFNVndSVllsZFJQNVNhSmNWSlBoVlJ3RTNSVWJaNE00Y2xtMnQxM19FN3p5LV9EY0tyZUMySWc2Tk1NN2ZDRFhjWGdIVnpHOVViYXUwVVFUbFRJdVEwcXdpb0wtVU5fZnRqekU1MEN2cC0tYlBrY1owMjlaT1dDRURUdmU5R2dJVlp5NXNLSzZIQkJMRjQ3T3lPczJYRHF5ZHRpQlAwLV9VRUxiRk9fQzZMbmVuc1Z1Z0RVVXNsM1JrTE8wVm_SAYsCQVVfeXFMT2U3d3dIYW1UYkN1aGJRMjI4VHV6Tnd2enp1YWNwTE9nYkpadU1HQTdwUW9lNmlZb0FwcUVhWk4tb1UxTFpGc0cwOHoxRGRxTVZ3UlZZbGRSUDVTYUpjVkpQaFZSd0UzUlViWjRNNGNsbTJ0MTNfRTd6eS1fRGNLcmVDMklnNk5NTTdmQ0RYY1hnSFZ6RzlVYmF1MFVRVGxUSXVRMHF3aW9MLVVOX2Z0anpFNTBDdnAtLWJQa2NaMDI5Wk9XQ0VEVHZlOUdnSVZaeTVzS0s2SEJCTEY0N095T3MyWERxeWR0aUJQMC1fVUVMYkZPX0M2TG5lbnNWdWdEVVVzbDNSa0xPMFZv?oc=5",
           "source": "Rosario3"
+        },
+        {
+          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "Reforma electoral en Argentina: reglas de juego al paso - la diaria",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDZCWVV6UzZFLUl5Y1Y5NmxtNVZvWjhlcGF1LXNhY3VuZnd1WEhVcHFUMFFtdlV0aDZTbXEzLXBYSzdDLTNzaWdEdThqalc2SkdQRkhYMW1sT2hJU2hGZGR3UnRoOWhoSlpHMG8zbHU0YVdxSlJEaEFuQlFBYnpBb093VnZ1c1BsTUR5eVcwN2hISE9ZbGhPdmZTT09qaWV1WThaMNIBtAFBVV95cUxNbExuQnR4V0hiVnJiSFd3UnpvYWJWSW9FcmlaVTZpRFVhZlBaTHA3R3ZFZVp1aEhDMmVKZTRRMG1ueldpRzh2aF9YbVM2ZjdDMUJmRFpmMzZUa2FIeW9kbGtEZU82S244RWU4M3B5NTFVbkNUaWlYWnFhYkNwTmg1VWRwSG44YkpuUzZLLXdqY2VUX013QVhjT2dTbi1WY052am5ZS3hlZHYtU0dlWXBUWEVZSjM?oc=5",
+          "source": "la diaria"
         }
       ],
       "source": null,
@@ -1375,6 +1435,31 @@
           "title": "Diputados aprobó Presupuesto 2027 de Milei: el voto de los misioneros - La Voz de Misiones",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3pIbDRneVl3Z1k2OEFWY2gwTndZenc0OGJCR3FPOTVYMnpkcDFuV0Ftay1zTkxRWWV2TkR4cndqSUZJdF9HUVlfRFlReU54UHdUdkF0WmhCZFhMazdHS05aR3ZSOG13a0g0Y2stLTJjQnBDODdMU3BqSV9jWnBQXzRSdjlPdFNEbkpVYzVqdWtJazIxRk9HdzFtd1dUcWdmVHl5cTBJb2Q?oc=5",
           "source": "La Voz de Misiones"
+        },
+        {
+          "title": "LLA reparte concesiones en el Congreso para salvar septiembre: desde el IVA a la mandioca hasta Ficha Limpia y el Súper RIGI - Perfil",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY1hheDZ2YTVmMHNCRTlYcEYxS3VlV1M4akIyWVN2cDVxR0NHT1dickhVdVJ1VExuaFRzQ2hFS2M5bXdaa0xCaTQ1dlpCSmR6aUVOZnZhdW5mYTdnbTZLSm1fTWlNcDZYbDF1X01ZbXNaaVczX2xILWlIa05VcDlNNS1HeFN5ZGpCT3d3Y1doM1gxSHRJaGpNVll5NS1Vck92cW4xa0RlS3hTS0JJcWZrQnVhVEplOG1FeXNWTml1VFN1eUNvdGtlRTc3cEJKUHlDWjZwNU91VzVaaV9ieDQ0SlZPOUFXN3MyZnZldlhSN2ctUGVXTnJ5amZyVGN4VE0?oc=5",
+          "source": "Perfil"
+        },
+        {
+          "title": "Confirman sesión de Diputados para tratar la reforma del Banco Central que quiere el Gobierno - MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWpIZWl2QXNsV2psSm1RRkNXdE9uaEpoaWtJbXExeU5VS1Zkb3VoVl9fOEdTTXRrTjVhMkdiOFlWWUxsczVveXFOcm5iTnVVU0VnRUJCWmZBemtaVkFDWE1OYWVIUnVnSld2bmNJZlRtUVFwSEtuXzlUd1EwVFJLZ1hNYWp5Rk5Qc0Njenh3M3FOaWdHWGl3VFdZLVhXaUpmbGoyV1l5bkJBTXA3NjZNQlgxZmhDbzdzTnhZejJ4QW90bDlwZkl5OdIByAFBVV95cUxPRWpIZWl2QXNsV2psSm1RRkNXdE9uaEpoaWtJbXExeU5VS1Zkb3VoVl9fOEdTTXRrTjVhMkdiOFlWWUxsczVveXFOcm5iTnVVU0VnRUJCWmZBemtaVkFDWE1OYWVIUnVnSld2bmNJZlRtUVFwSEtuXzlUd1EwVFJLZ1hNYWp5Rk5Qc0Njenh3M3FOaWdHWGl3VFdZLVhXaUpmbGoyV1l5bkJBTXA3NjZNQlgxZmhDbzdzTnhZejJ4QW90bDlwZkl5OQ?oc=5",
+          "source": "MinutoUno"
+        },
+        {
+          "title": "La reforma del Banco Central obtuvo dictamen en Diputados y el oficialismo busca llevarla al recinto el 26 ... - Rosario3",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZTd3d0hhbVRiQ3VoYlEyMjhUdXpOd3Z6enVhY3BMT2diSlp1TUdBN3BRb2U2aVlvQXBxRWFaTi1vVTFMWkZzRzA4ejFEZHFNVndSVllsZFJQNVNhSmNWSlBoVlJ3RTNSVWJaNE00Y2xtMnQxM19FN3p5LV9EY0tyZUMySWc2Tk1NN2ZDRFhjWGdIVnpHOVViYXUwVVFUbFRJdVEwcXdpb0wtVU5fZnRqekU1MEN2cC0tYlBrY1owMjlaT1dDRURUdmU5R2dJVlp5NXNLSzZIQkJMRjQ3T3lPczJYRHF5ZHRpQlAwLV9VRUxiRk9fQzZMbmVuc1Z1Z0RVVXNsM1JrTE8wVm_SAYsCQVVfeXFMT2U3d3dIYW1UYkN1aGJRMjI4VHV6Tnd2enp1YWNwTE9nYkpadU1HQTdwUW9lNmlZb0FwcUVhWk4tb1UxTFpGc0cwOHoxRGRxTVZ3UlZZbGRSUDVTYUpjVkpQaFZSd0UzUlViWjRNNGNsbTJ0MTNfRTd6eS1fRGNLcmVDMklnNk5NTTdmQ0RYY1hnSFZ6RzlVYmF1MFVRVGxUSXVRMHF3aW9MLVVOX2Z0anpFNTBDdnAtLWJQa2NaMDI5Wk9XQ0VEVHZlOUdnSVZaeTVzS0s2SEJCTEY0N095T3MyWERxeWR0aUJQMC1fVUVMYkZPX0M2TG5lbnNWdWdEVVVzbDNSa0xPMFZv?oc=5",
+          "source": "Rosario3"
+        },
+        {
+          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "Reforma electoral en Argentina: reglas de juego al paso - la diaria",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDZCWVV6UzZFLUl5Y1Y5NmxtNVZvWjhlcGF1LXNhY3VuZnd1WEhVcHFUMFFtdlV0aDZTbXEzLXBYSzdDLTNzaWdEdThqalc2SkdQRkhYMW1sT2hJU2hGZGR3UnRoOWhoSlpHMG8zbHU0YVdxSlJEaEFuQlFBYnpBb093VnZ1c1BsTUR5eVcwN2hISE9ZbGhPdmZTT09qaWV1WThaMNIBtAFBVV95cUxNbExuQnR4V0hiVnJiSFd3UnpvYWJWSW9FcmlaVTZpRFVhZlBaTHA3R3ZFZVp1aEhDMmVKZTRRMG1ueldpRzh2aF9YbVM2ZjdDMUJmRFpmMzZUa2FIeW9kbGtEZU82S244RWU4M3B5NTFVbkNUaWlYWnFhYkNwTmg1VWRwSG44YkpuUzZLLXdqY2VUX013QVhjT2dTbi1WY052am5ZS3hlZHYtU0dlWXBUWEVZSjM?oc=5",
+          "source": "la diaria"
         }
       ],
       "source": null,
@@ -1399,14 +1484,39 @@
           "source": "Tiempo de San Juan"
         },
         {
-          "title": "Tras un cruce con Miguel Vega, Leopoldo Soler pegó el portazo al interbloque Justicialista - Diario de Cuyo",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVEMtek1MTXBma3FuTjJ5dzJ4WTFZUWdYQmg3dG15c1pkbFFSRmt2UjNuR3BZUmM3Tl9IMFRrUS1BUTFNT2dQNlJSMGQxQlNQb1pFbzZISFhPNmhtTlU4b21zd0ViNjJfWlVpcVZYbWM3WjJ0c2lSMFVxZDNjU1BKTUVyQkxFdGxBQ3MxMlZDN1NwSkh4dUNZVGVDeDkwcGVXem1iS2NYb0xXMXdOaF9iNlRpSTNDazRNeUJNMExYUWlZbWZ3VGwwalZycFp2b1pX?oc=5",
-          "source": "Diario de Cuyo"
-        },
-        {
           "title": "Vega y Soler protagonizaron un fuerte cruce durante la reforma electoral - Diario Huarpe",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQzFBbUJxSTdQTnU2RE11V1A3YmMtdE9WTllVNVFlUDFuNENGU0lYZlp0bHBWMVU5OHA0bk83M1FTcFhfeEVrTlFlWWZXdGJ0VG1xMC1GUUxhX3dxNEhLN0ZVbU1PdlNGT180M0JDOG1Kc0s1bDJaV2FRTWRheFpfdDNnWTBOejI4aW1tclJEZjRaUzd0VU1vNVpFZzg1VzhPNXVnd3Z0V2JqUzBaRjdIdTlreVRUUlVBRlhWZlFuOA?oc=5",
           "source": "Diario Huarpe"
+        },
+        {
+          "title": "Rojo de la Vega arremete contra la Reforma Electoral: “el diablo está en los detalles” - Infobae",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1FseWVPRHBiMXp6WVVEdFBFQjRpTWN3Y0hnck50X0JTVHZEb3VQbnZNakY0aFRxcm1Fay1Xc0NZcEVlT2xwdlVwTnU5UFFHbWFzTjdrY2dOZk9UVGd0Mm5meThXS0lVZE80UllRTmhySXA0anpYYmRBTHBIQmQ2cGZDVlVSOGZWTmRMWHVrQmtXVWUzbEFLQUh1VTlHS2h5bU9XbWxaUVRGaXBFRlpqM3l6cUhLRDZBSjhxMHJnV05teGNR0gHfAUFVX3lxTFBxRjVkckgzZFBaYS1pTklzNS01M0pmMkFCTG5MNnUwRFh1RVphX2UwNG1WdnczQ0toRjJTTGR5WWRFNFhvSkpJaDd6NmdnSldFZENQc2FoaElVcVdlOC1mR1pjU2t5TG12MUlVT0ppdjMzSlhHWWQtbVBQSXVBVWRySW9OSXRMLWc1MF9jRzFvWTRWVnFDd0tTUG5SQ2dVdXJDYVJ3Nnh6SGc5RTBwU3M5dlNqV2w1TV9uanhOTVFmV09VT3N6WG5Qbk5udkZ5WUxySzdNQ2NJdHV5WlEzekU?oc=5",
+          "source": "Infobae"
+        },
+        {
+          "title": "LLA reparte concesiones en el Congreso para salvar septiembre: desde el IVA a la mandioca hasta Ficha Limpia y el Súper RIGI - Perfil",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY1hheDZ2YTVmMHNCRTlYcEYxS3VlV1M4akIyWVN2cDVxR0NHT1dickhVdVJ1VExuaFRzQ2hFS2M5bXdaa0xCaTQ1dlpCSmR6aUVOZnZhdW5mYTdnbTZLSm1fTWlNcDZYbDF1X01ZbXNaaVczX2xILWlIa05VcDlNNS1HeFN5ZGpCT3d3Y1doM1gxSHRJaGpNVll5NS1Vck92cW4xa0RlS3hTS0JJcWZrQnVhVEplOG1FeXNWTml1VFN1eUNvdGtlRTc3cEJKUHlDWjZwNU91VzVaaV9ieDQ0SlZPOUFXN3MyZnZldlhSN2ctUGVXTnJ5amZyVGN4VE0?oc=5",
+          "source": "Perfil"
+        },
+        {
+          "title": "Confirman sesión de Diputados para tratar la reforma del Banco Central que quiere el Gobierno - MinutoUno",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWpIZWl2QXNsV2psSm1RRkNXdE9uaEpoaWtJbXExeU5VS1Zkb3VoVl9fOEdTTXRrTjVhMkdiOFlWWUxsczVveXFOcm5iTnVVU0VnRUJCWmZBemtaVkFDWE1OYWVIUnVnSld2bmNJZlRtUVFwSEtuXzlUd1EwVFJLZ1hNYWp5Rk5Qc0Njenh3M3FOaWdHWGl3VFdZLVhXaUpmbGoyV1l5bkJBTXA3NjZNQlgxZmhDbzdzTnhZejJ4QW90bDlwZkl5OdIByAFBVV95cUxPRWpIZWl2QXNsV2psSm1RRkNXdE9uaEpoaWtJbXExeU5VS1Zkb3VoVl9fOEdTTXRrTjVhMkdiOFlWWUxsczVveXFOcm5iTnVVU0VnRUJCWmZBemtaVkFDWE1OYWVIUnVnSld2bmNJZlRtUVFwSEtuXzlUd1EwVFJLZ1hNYWp5Rk5Qc0Njenh3M3FOaWdHWGl3VFdZLVhXaUpmbGoyV1l5bkJBTXA3NjZNQlgxZmhDbzdzTnhZejJ4QW90bDlwZkl5OQ?oc=5",
+          "source": "MinutoUno"
+        },
+        {
+          "title": "La reforma del Banco Central obtuvo dictamen en Diputados y el oficialismo busca llevarla al recinto el 26 ... - Rosario3",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZTd3d0hhbVRiQ3VoYlEyMjhUdXpOd3Z6enVhY3BMT2diSlp1TUdBN3BRb2U2aVlvQXBxRWFaTi1vVTFMWkZzRzA4ejFEZHFNVndSVllsZFJQNVNhSmNWSlBoVlJ3RTNSVWJaNE00Y2xtMnQxM19FN3p5LV9EY0tyZUMySWc2Tk1NN2ZDRFhjWGdIVnpHOVViYXUwVVFUbFRJdVEwcXdpb0wtVU5fZnRqekU1MEN2cC0tYlBrY1owMjlaT1dDRURUdmU5R2dJVlp5NXNLSzZIQkJMRjQ3T3lPczJYRHF5ZHRpQlAwLV9VRUxiRk9fQzZMbmVuc1Z1Z0RVVXNsM1JrTE8wVm_SAYsCQVVfeXFMT2U3d3dIYW1UYkN1aGJRMjI4VHV6Tnd2enp1YWNwTE9nYkpadU1HQTdwUW9lNmlZb0FwcUVhWk4tb1UxTFpGc0cwOHoxRGRxTVZ3UlZZbGRSUDVTYUpjVkpQaFZSd0UzUlViWjRNNGNsbTJ0MTNfRTd6eS1fRGNLcmVDMklnNk5NTTdmQ0RYY1hnSFZ6RzlVYmF1MFVRVGxUSXVRMHF3aW9MLVVOX2Z0anpFNTBDdnAtLWJQa2NaMDI5Wk9XQ0VEVHZlOUdnSVZaeTVzS0s2SEJCTEY0N095T3MyWERxeWR0aUJQMC1fVUVMYkZPX0M2TG5lbnNWdWdEVVVzbDNSa0xPMFZv?oc=5",
+          "source": "Rosario3"
+        },
+        {
+          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "Reforma electoral en Argentina: reglas de juego al paso - la diaria",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDZCWVV6UzZFLUl5Y1Y5NmxtNVZvWjhlcGF1LXNhY3VuZnd1WEhVcHFUMFFtdlV0aDZTbXEzLXBYSzdDLTNzaWdEdThqalc2SkdQRkhYMW1sT2hJU2hGZGR3UnRoOWhoSlpHMG8zbHU0YVdxSlJEaEFuQlFBYnpBb093VnZ1c1BsTUR5eVcwN2hISE9ZbGhPdmZTT09qaWV1WThaMNIBtAFBVV95cUxNbExuQnR4V0hiVnJiSFd3UnpvYWJWSW9FcmlaVTZpRFVhZlBaTHA3R3ZFZVp1aEhDMmVKZTRRMG1ueldpRzh2aF9YbVM2ZjdDMUJmRFpmMzZUa2FIeW9kbGtEZU82S244RWU4M3B5NTFVbkNUaWlYWnFhYkNwTmg1VWRwSG44YkpuUzZLLXdqY2VUX013QVhjT2dTbi1WY052am5ZS3hlZHYtU0dlWXBUWEVZSjM?oc=5",
+          "source": "la diaria"
         }
       ],
       "source": null,
@@ -1454,6 +1564,16 @@
           "title": "Reforma electoral en Córdoba: la UCR acusa a Llaryora | 21 de diciembre de 2026 - Hoy Día Córdoba",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTXI3a2NZa0t3TmdXU2N6LWhfZ1lhQXlWSDNfdWVtbVVVendORkg4Y1dLeGJvTUNvT3dMZndmNUllS240QkpEWHVuRlV5TnR5Ul9jLWpudEVoSGs4SjdQWHVqS1ZCSnRPLWdLUHQ4M2xvbTFaaWxCWmJTQkpjbE1FSVVONC01YXBNdTZvY3gtUXFIdUxrNVhhXzJWU2hBOW1ITDd3UGJQTzBWbVg4YVdYSEhRQlNCYjVnRDhGamh5b1dEUlZERnVpSDJB0gHPAUFVX3lxTE4zT3oza2N0MllrT0NzRVFWRWJQc21mUy1yVmJZOHRNa0s1YVZ5WlhKcGY4UHdTQWJJWGhmeWkya3VFNVkwbTVPVE56ZE8yTlJEcEl4WmNuUEh0OEFiMFpIZW56VzJVZWE0cElBZm9GaTBRUl83QVk1NXg2T0hkNjE2cFd0WUdwMEtiRFZDajUweFNrak44RHREYUt0WEtrcHVZdFJITDMzNElQT0VOWVJRWmxVZGw1WXdRTEYtMzRsTThoN1lKNjhjRTlPSGZSdw?oc=5",
           "source": "Hoy Día Córdoba"
+        },
+        {
+          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
+          "source": "EL PAÍS"
+        },
+        {
+          "title": "Reforma electoral en Argentina: reglas de juego al paso - la diaria",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDZCWVV6UzZFLUl5Y1Y5NmxtNVZvWjhlcGF1LXNhY3VuZnd1WEhVcHFUMFFtdlV0aDZTbXEzLXBYSzdDLTNzaWdEdThqalc2SkdQRkhYMW1sT2hJU2hGZGR3UnRoOWhoSlpHMG8zbHU0YVdxSlJEaEFuQlFBYnpBb093VnZ1c1BsTUR5eVcwN2hISE9ZbGhPdmZTT09qaWV1WThaMNIBtAFBVV95cUxNbExuQnR4V0hiVnJiSFd3UnpvYWJWSW9FcmlaVTZpRFVhZlBaTHA3R3ZFZVp1aEhDMmVKZTRRMG1ueldpRzh2aF9YbVM2ZjdDMUJmRFpmMzZUa2FIeW9kbGtEZU82S244RWU4M3B5NTFVbkNUaWlYWnFhYkNwTmg1VWRwSG44YkpuUzZLLXdqY2VUX013QVhjT2dTbi1WY052am5ZS3hlZHYtU0dlWXBUWEVZSjM?oc=5",
+          "source": "la diaria"
         }
       ],
       "source": null,
@@ -1473,9 +1593,9 @@
           "source": "Perfil"
         },
         {
-          "title": "Aprobaron Presupuesto y reforma electoral - El Diario del centro del país",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd3ltX05uaGNNTW1lMDZmTi1IaUZqVGJBczhFWDZKaGF5VTh4MHBkcGQtWlpjMmZBQ2FlQ2dnbTFONFgxNVlUclJGaFJpU0V2a001VkxUdWo4ZVg5bmdaVFdWT3Bha05aYTY0SGFsR1V0SktRYlVRY1NGcDJrN0c0VkQ1ZGJjTldKNTJVdFpIY3VyZTgzazhzYlQzdGNkem54Q1hzSGVCWG5CZGh3?oc=5",
-          "source": "El Diario del centro del país"
+          "title": "La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral: cruces y retiro de la oposición - Cba24n",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTFBBVHB6STU3UzRWaEJpUEwzRWpSUXAyQVFPcGpaLWJ3UTlTaDBkeHBtX0NNSWNXWlBRbnBNOWQtVk9OMDFqcnBwX3RUcTJ1QnVDZGdVb1dtMktzVzRhUmhqU0c0YlhRRFFLblFaYUNOcV9WcDcyeEY3cUd4T2JESGVKZlQtSmI5blhzWXZ1VnYtX2p5YmdEM0g4TTJEbmJMR0JvdlUyNUctYnQ3Z0RoN29sQXk4Yy1ndTBDT1YwM0UxVkNqbHhSeUZ3clJfelNMWUZGM3BxS05TS1RHTkJhYTFKOVpVWkNiMGJlajJOT0hsNXNrdnpuNm1tNWs?oc=5",
+          "source": "Cba24n"
         },
         {
           "title": "Legislatura: el oficialismo aprobó en soledad el Presupuesto 2027 y la reforma electoral | 24 de diciembre - Hoy Día Córdoba",
@@ -2038,13 +2158,13 @@
           "source": "Infobae"
         },
         {
-          "title": "Gustavo Petro advierte a México por empresa con contratos electorales en medio de la polémica del INE - Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQmZabHJZbFFEVGdZVU8zUUtfaE1uRGI0ajRRQU9tTDdpZTJtMzc0OXpwRkJ3dGhLLXgxM1RFWTI3dktFcEN3U1NwdEJMXzFBamswV0lNVXpRaC1fYmZrZlh0SFZBNGt2dlRtVnkwUk9WUkt1ZDhPeGJiR3liOV9YTHpWaWtsaUdsVlFRbU1pbGVrX0NDcEU1eTVCcjJiRjNLTDZEMWs4UFQwSzh5RkVFLXRDMDVkc0k5TTFON2VxcEJiU2FQeVlpT3FsWWJ4bmpZTTN6RVhwNWpDZFA30gH3AUFVX3lxTE9PVnYxNlBOa3hMRkV5NzE5NDQ2TUJZTF9IQ0plcEhpczI3VFpiMlUtcUgtVV84Zkt1RUlkNVZ3czBWM2NRSkRJMEpORWZsVWNyVnpqV0NyaUxFUXpEVUY5aEUtX3B6U3NJZHY2SUlNRjlsN3ZVZ3BXRE9ZUnpRSm9jcG5OWjVXUlBzdWg0cE1BWDJOMkdsRXBCOXpwX2ZjMVRiOUlRUmc2SW9xeWJaOGtLQXQ2cWdpaEZHUHhUaDJDSDM4dnhad2pMV3lfeDQ4TnRWVUxsa0RXcUhVYm1pWWE2WVZNdzZZdmhrbmhrc3ZmZkRmQWNfVG8?oc=5",
+          "title": "Lorenzo Córdova confiesa a qué candidatura aspira: extitulares del INE e IFE defienden pertenecer a partido SOMOS - Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSzJHRWo5UlZ3OXJlaUhmNFVNUXhNTmJwTnM1M0FoSS02azRlM21RZ2ZXWFVOeUc5QWVUMDQwQlJTZ1YxZmJtbk1VSE85OXpjSXI5RHpqVzhFX2dFOFEtQlpHTWl1TmdGRGhFRVRPalRZNXNWZ2lrX2s5aExuV2JfcThNb2FfcGpmVnFuTnFUZElNVndxaWljalVXbEgyRElJWDZtOWpTX2RYaFllak9VUVl1RDdaYVVwX1AyQU13QW1uNG9HVFRqUk9sMlpaLVFRMUFXN21aS09Dd003SkpZYUg4QjlWYTlZNGcw0gGGAkFVX3lxTE50NzA2S0IxNG50dDhnMUFYcmpUUWV2OEhfcS1TYTFjMVlRbzhNd3JVbEtkYzdQaUtmc1ZBV1pkR2NDaGt4RU8yX2FUYzFLeGttOWtKNFlscDltOHk4NnlWTF9UeWUxVFYtbjlBWHJJaHQzeE9YbTRiaEJFallUQ2pDS24zV21JMVdZWXBSSWdzOFYtVFRGWEtsSDkzaFlsSzVVME8yc3JsNVNYb0Vid0VVQXF3dmNOR29ub0JmeWdLS2lCaUdkcjd0SS1QSEJqTGhBVEJMYzQ5dUdiazZrZlFWdS1rWU9TMXJWc05vSXVkNk0tb25fekVuT24yUDJhTWRNMFdEN2c?oc=5",
           "source": "Infobae"
         },
         {
-          "title": "Lorenzo Córdova confiesa a qué candidatura aspira: extitulares del INE e IFE defienden pertenecer a partido SOMOS - Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSzJHRWo5UlZ3OXJlaUhmNFVNUXhNTmJwTnM1M0FoSS02azRlM21RZ2ZXWFVOeUc5QWVUMDQwQlJTZ1YxZmJtbk1VSE85OXpjSXI5RHpqVzhFX2dFOFEtQlpHTWl1TmdGRGhFRVRPalRZNXNWZ2lrX2s5aExuV2JfcThNb2FfcGpmVnFuTnFUZElNVndxaWljalVXbEgyRElJWDZtOWpTX2RYaFllak9VUVl1RDdaYVVwX1AyQU13QW1uNG9HVFRqUk9sMlpaLVFRMUFXN21aS09Dd003SkpZYUg4QjlWYTlZNGcw0gGGAkFVX3lxTE50NzA2S0IxNG50dDhnMUFYcmpUUWV2OEhfcS1TYTFjMVlRbzhNd3JVbEtkYzdQaUtmc1ZBV1pkR2NDaGt4RU8yX2FUYzFLeGttOWtKNFlscDltOHk4NnlWTF9UeWUxVFYtbjlBWHJJaHQzeE9YbTRiaEJFallUQ2pDS24zV21JMVdZWXBSSWdzOFYtVFRGWEtsSDkzaFlsSzVVME8yc3JsNVNYb0Vid0VVQXF3dmNOR29ub0JmeWdLS2lCaUdkcjd0SS1QSEJqTGhBVEJMYzQ5dUdiazZrZlFWdS1rWU9TMXJWc05vSXVkNk0tb25fekVuT24yUDJhTWRNMFdEN2c?oc=5",
+          "title": "“No hay caldo que no se enfríe”: Ignacio Mier descarta fractura en Morena y pide calma por las inconformidades del PT - Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQlRZQ21Wa2tjaHNzWGY5WXBGT0NVVWVMdlplVmJRYkpLME9pdzlSbnV5NE44Qm5XeWl3MFBWUmVaSVlMT3Q3NldUSEx2aEx6cDNuUWVDT2J1YVJQNEtYSGtxOE5jVWtjYUVxZGs4dVFXdjZBOWJ4bEo0enZMQzUzQWNzbXA2Y3d4d1A4eUgtYktHLVBBTnNoTVRLRS1WR1NWSkk1YWR0cjZhZFpmWlU4c1ZidUZaNWtGNG9zRWVVdXZBMVlseDFEV3hQTTNIWVcwMG5fS0tBdE44WFd1TlN2Tnh0eEg4ODMzRUZoek930gGIAkFVX3lxTE40bEI3TUZyQzh4U1RnZEU0VW9VckFVNUpkaUhXaVh4Q21HUTVzWE0xVjBBM2NjSktwMUNNZExXUkZIWklrckNfbzZVdUpYckdJejdHZ2J1cHRYY2ctRWVTbVU5d3JmczY1dnpxWm81UFFSOXBKdlRpWUkyREpJVmU0ZF9rd2dXMmJ5Z1Q0NzgwbkN2dWhqRjNsa2xfLThjLXhaZW5jTGJ0QllYdTVmQlNpM2tHem9MQi1tQTVwcklVenVpNVNhU2hYVEE3VFcxQnNOYlpNSXNBX2g1ZGpodFFwVGlNVENYUlh5M0laT2NOWEJ0WkdRVGNmMTJlak03NG9OSjJNek1acA?oc=5",
           "source": "Infobae"
         },
         {
@@ -2209,9 +2329,9 @@
           "source": "NewsDigitales"
         },
         {
-          "title": "Diputados aprobó la reforma política y no habrá PASO en las elecciones presidenciales de 2027 - Gente de Salta",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa3BOOFRPZXJhU2lGMkdyV3FMS09wNEZaY3FxY3JreHlTMEplNk05dEhyWmppU3lPVnlEeW95alo5LW42NElHekR3NXMxVXhkeUo3TER6bTFROHBzY3Z0czZXYktuVzlBVlZQblNNdTk3a3RKVUczTzJxWDZmZlJXNzdrb29STkR5dU5rTTdPWUZGdHVkYkJYOUdSazhoSG5ZcmNoR21FempmVnlwOTA2SjdsaTl4bTg3UG9PT9IBwgFBVV95cUxNQ1hhQkRFNEJCc0ppeTJOamZmRHNkOERvM3hQdGV6WlJ2ckZQTHlmU01aWko0RllwaGp5Z1d2N01IOWJNSzR6TklYMHpsb051ZlRDYWY4cGI4VXFYaXROc0lrX1dmekRlc2ptM3Y1dkpYNndkOUxwcWtqTnFNVVloWGlSSkJWTmx3OG9xOHNZRWNkN3lVMXZhMi1CMFhJVlh4U3g2Z1hOejVnV1U4dUo4cVpubXNIdVR6SW1xSXdfd2M0dw?oc=5",
-          "source": "Gente de Salta"
+          "title": "Bullrich opinó de la eliminación de las PASO y tuvo un cruce con Pichetto - Parlamentario",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWozbTdkbFh4VFJRbUZsdVlJWDVZeVBJTndYN3RWeDk0VzM2SmtVTzlhbHV4TzBsdmZIWEtGSnVZWlFjdHc4RUgxM190QlFHOVVscE4zRjBuLTNyRjFvdmw4U3JXc0w2ZjRiSUFOZ0VEM3FvWWN3bDVQWEw1Z19IbnRmMVNDYzc5X1EweG1IeDlOTGthQ3BuazZ5RWdWdVhJcWg4aXV6OEZyT01JOWowRUhzVHdXQQ?oc=5",
+          "source": "Parlamentario"
         },
         {
           "title": "Massot afirma que la eliminación de PASO favorece a Milei (mobile) - Mnews diario digital",
@@ -2442,9 +2562,9 @@
           "source": "Tiempo Sur"
         },
         {
-          "title": "Carla Deiana: «El Frente de Izquierda sale a dar pelea contra Pullaro y Milei» - El Ciudadano",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHhIeEZNNGFLN2EtQ3A0MkR0bDd5ZGpNRmE0MXNnZEpKbkIxT3RUSllzOGJxOXoxSVBBdDEwdWNHaUc4RXFzeFdzYmNLN0RoNjUtVUNNemlpWTJiaUVtOHl0N0JJTVJnT2VrWnA0cTVqdE52R2ZfVWhKQklHSGplVVNIaG1Zbk52ajM4eDB0eXIwNGdLSUlYMlBCZFg2SVlQTGZicExn0gGrAUFVX3lxTFAtZlhnbF92ejU1eEJhT21RdEdzR2ZQcWZQV0N3ZnVxRmhzeEl3eGxRUmZsbzBiQWY4aHRFUmFCdkZPZnBNZEVUUWZTbzZEYnRvenYwNXRTVE1aYVpDM01VLW50T1R3cXBSRloxRE1OTGEtdldKR2xmNDh3VmRNN3RHSkowRk1tWGRoU3F6ZS1sc2tmVmNNLXA4WHR4WE1wdkNYZGF3OWZvaThkRQ?oc=5",
-          "source": "El Ciudadano"
+          "title": "Dictamen para la reforma electoral: salvavidas reeleccionista de Milei con aval de la oposición patronal - Prensa Obrera",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGpqcE53WjZnLU5HdWZ0bmd5R1FKWndXM0xSdlNQTlV5dFItQ2xYZ1RrVzl6a01XQzZKdWM5YVJaODdPSUlEYmRVV25GbEZpdVMzX1V5RGNyVEJpOFMzVjVXdDV2YTdLY2w5Mmg5ejh6dE1QODhIWDYyMnpScTlKMHlVWEd4aEg1TGVtMWVDbldPYnZPbFc3R2xNZFlXTXQybUZTNjg2clY4TUtMSmo2WVFGMW9uTVZMSE5ia0szXzVrVmRvRmlqRmpkYlBRU0lJVjBrUA?oc=5",
+          "source": "Prensa Obrera"
         },
         {
           "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
@@ -2499,9 +2619,9 @@
           "source": "Partido Obrero"
         },
         {
-          "title": "Carla Deiana: «El Frente de Izquierda sale a dar pelea contra Pullaro y Milei» - El Ciudadano",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHhIeEZNNGFLN2EtQ3A0MkR0bDd5ZGpNRmE0MXNnZEpKbkIxT3RUSllzOGJxOXoxSVBBdDEwdWNHaUc4RXFzeFdzYmNLN0RoNjUtVUNNemlpWTJiaUVtOHl0N0JJTVJnT2VrWnA0cTVqdE52R2ZfVWhKQklHSGplVVNIaG1Zbk52ajM4eDB0eXIwNGdLSUlYMlBCZFg2SVlQTGZicExn0gGrAUFVX3lxTFAtZlhnbF92ejU1eEJhT21RdEdzR2ZQcWZQV0N3ZnVxRmhzeEl3eGxRUmZsbzBiQWY4aHRFUmFCdkZPZnBNZEVUUWZTbzZEYnRvenYwNXRTVE1aYVpDM01VLW50T1R3cXBSRloxRE1OTGEtdldKR2xmNDh3VmRNN3RHSkowRk1tWGRoU3F6ZS1sc2tmVmNNLXA4WHR4WE1wdkNYZGF3OWZvaThkRQ?oc=5",
-          "source": "El Ciudadano"
+          "title": "Dictamen para la reforma electoral: salvavidas reeleccionista de Milei con aval de la oposición patronal - Prensa Obrera",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGpqcE53WjZnLU5HdWZ0bmd5R1FKWndXM0xSdlNQTlV5dFItQ2xYZ1RrVzl6a01XQzZKdWM5YVJaODdPSUlEYmRVV25GbEZpdVMzX1V5RGNyVEJpOFMzVjVXdDV2YTdLY2w5Mmg5ejh6dE1QODhIWDYyMnpScTlKMHlVWEd4aEg1TGVtMWVDbldPYnZPbFc3R2xNZFlXTXQybUZTNjg2clY4TUtMSmo2WVFGMW9uTVZMSE5ia0szXzVrVmRvRmlqRmpkYlBRU0lJVjBrUA?oc=5",
+          "source": "Prensa Obrera"
         },
         {
           "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
@@ -2886,16 +3006,6 @@
           "title": "Diputados: Natalia de la Sota votó en contra tras cuestionar la reforma electoral del oficialismo - Cba24n",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxON0NHNE1FSzhienp4Z2lvMFZVTWxlbHV1Q2JSLWxsQXNVT3g2Ri00dUlIVkEtQUZKVGxMTmVKYjhQcmUtbkxZUzc1b1R2WU5fcGJ4OFUwaFp1bTJzMndNcHdESllhRE5VaVR4cjAzTDhZV0NjMkY1RDlPSi1hVno1TVpOQ2lsNlJkc0I1TXZ1YnZKNGtVZ2pKVGk4M1VPUTRMLUZfTW85Q29nMkthNGxBbDFscF9keFgwYXJnTTNEazNQWVJVOXl6bW5Ma0lLMldtU29yM0RzVnZLSkl0OFFzbC1pa2UwVnJmNHJQbUVfTTI?oc=5",
           "source": "Cba24n"
-        },
-        {
-          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
-          "source": "EL PAÍS"
-        },
-        {
-          "title": "Reforma electoral en Argentina: reglas de juego al paso - la diaria",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDZCWVV6UzZFLUl5Y1Y5NmxtNVZvWjhlcGF1LXNhY3VuZnd1WEhVcHFUMFFtdlV0aDZTbXEzLXBYSzdDLTNzaWdEdThqalc2SkdQRkhYMW1sT2hJU2hGZGR3UnRoOWhoSlpHMG8zbHU0YVdxSlJEaEFuQlFBYnpBb093VnZ1c1BsTUR5eVcwN2hISE9ZbGhPdmZTT09qaWV1WThaMNIBtAFBVV95cUxNbExuQnR4V0hiVnJiSFd3UnpvYWJWSW9FcmlaVTZpRFVhZlBaTHA3R3ZFZVp1aEhDMmVKZTRRMG1ueldpRzh2aF9YbVM2ZjdDMUJmRFpmMzZUa2FIeW9kbGtEZU82S244RWU4M3B5NTFVbkNUaWlYWnFhYkNwTmg1VWRwSG44YkpuUzZLLXdqY2VUX013QVhjT2dTbi1WY052am5ZS3hlZHYtU0dlWXBUWEVZSjM?oc=5",
-          "source": "la diaria"
         }
       ],
       "source": null,
@@ -2928,21 +3038,6 @@
           "title": "Cómo votaron los diputados patagónicos la eliminación de las PASO - La Tecla Patagonia",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1M3TkUydXlBWFM5TWhpdGJJSFplRTQ0NVgweEt2RVktOTBabWJybWY5RGRMbElDd2ZXWHZDZGRGN2gxQ0RVNTMya2ExdnBSeVpBaFlucVktREpFWFhoeWlqU1RIUURHd0dSN0VhYUl4S0M0THo0X0R3bDJud2tTT2NzaUJ1NEIxd0tnZjl2NHlsaEdOdGRsNkhGVWNkX2QzUmgwR3I1blBWZjdD?oc=5",
           "source": "La Tecla Patagonia"
-        },
-        {
-          "title": "Reforma electoral: uno a uno, los ocho cambios aprobados en Diputados con la suspensión de las PASO en 2027 - Diario Río Negro",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2JBbWp3M2V0Slg0NzdDNEFyV2RvaEtmUUJTR0dFb0J1R3d6Z2JHS0I5V0FCUjIzc1hpRkw5ekdlckRmYU9uTWd3akdQTk5Ccl9fd2ZoVGNpejBaVXJWYVRLaE0wQnQ4ODdUMzdweFo3MnZWT3c4N2F6QndtZmMzZGduMzZvNXZ4TjE2LV91eDNSVy1yUDZaT0p5U25GbkNfeGRMRjlIN09HelBXUVRVWktzSDdiTzBsbm9UVmVVVG8wb05BaXlsMVJaUFhJcUlpbGZDYWkzejVCWlBaZVZxOWFrTHR5UdIB7gFBVV95cUxPSEYwSTcyY1dnLXFvT0pMdFZMSWo3T0dwVlR5YzktV2NpQTJkLVBWZkFPQUdBbUNtcTVOWF9faDI5MEtpMHFBN05RVEFza3JERmxERExrOTdFX04tWU5jQ3JXMHcycEQ5UHlsdy03QTAxOFBYMGROaUE5VURWbnVzdmdyX0NSTElIUVpmcGtJRXdlREZZb253emV0OEZJVzRKX3JWczI2TE80akF1UkdEYmx0S2wzR0FOeDhnbmtZcmdsU0FhaU1zRkR2MVNFQXBoTkhPZ2NsZ1N5cThvOURUa05HSm1pUW4wNGk5b3h3?oc=5",
-          "source": "Diario Río Negro"
-        },
-        {
-          "title": "Reforma electoral: cómo votaron los diputados nacionales neuquinos - Lmneuquen.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYnpOYldqVGxHYnRINXNxb0w3cXRPaGgxMDVhZldnaHg2bVdWcERkakUwRjQ3MGVuSThhVklkdzFZaUs5RmsxX2NjaFNEUWphVGhLSW5uUm4xMUUzU1hOcnYxUkhacU1GejY1dVdnNzc4dlRqdlN4cndCRl9XUU1PY3dwWmtkYUdkOUxtZlJDVlhXd3FUY1h6SEhodHExaVgxM2pqdFRUTGI1aUEy0gGyAUFVX3lxTE1UTURkUThtbnQySzVMZ0hERERDOUdhSlZGTTVVWVNZVWtYWm9McHlySjFMWUd0U0lRRV9iUjUwekFESlhzZ09Hd1VVZnhoSUFFS2xwVHFZSnY4cTZDa2dJbUZWUDNMT2NiVWFtY1g3MnBQd2NBQzJDRGw3SFFyM05RWjIwcUZ2S0pMUjRPdDMwYVY2azVubTVUS2dNajJpaXdUaGN6TmFBcWNxaFRmYmxpb0E?oc=5",
-          "source": "Lmneuquen.com"
-        },
-        {
-          "title": "“¡Gran jornada legislativa!”: Karina Milei y la plana mayor del Gobierno celebraron la aprobación de la reforma electoral - Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZnQxM0dCZzhDZVdJRVhxQkNPRnEtZHNNc3doTEJwUGdFUWVONFF2bkZRZUxzODR2NkE0Z2pYYlItSTNRUjZJRGtvVWI0RjZIcHRqTlMwNjVWbGNZc05MTTZtaFF4SE5WQTJzVzF6V3NVQWpjd3Z5UjVOdzdtbDJqVHlVZWJQSmJaaWdPT1ZDZEhiTzhVN3hJN3ZUV2x1a1ZZOEliSFNXRkhTM3lpbUlGRmZuLWczME1LRklEQ25hNTdoZEdkQXZHNkZOUlZqNjZxNlNYWThPMUrSAfMBQVVfeXFMUGViMVBtX29jNU9uaEFJTGhubVZJUVZhaWtkeG1aWGI4RmRsWHlteXdrdHNEaHVNcU56Q2llTUY5NWtSeGpkdVcyeU1GWHJyTk9PYS1pLWhIZ3Iyd0NvRmF6d2ZIdlRrSzhaMVRkdllyTm9rNnJfWTZDWU9YMldQczc1TExzdng3dHRuR05HU0dDelJKd1dzYTZpRUgxcm9GV0FOS1FCWGdfWjdJRG9tYi1OOXNFalZlaU1RZ0hrdlRXTWc1djRQWmNlOWVURm05RWQwX3ZXX25mcDlBRTNIMVhabDhkR2hGSlJoQ0RaQmpNdmNJ?oc=5",
-          "source": "Infobae"
         },
         {
           "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
@@ -2992,6 +3087,11 @@
           "source": "Letra P"
         },
         {
+          "title": "Diputada Ana Ianni cuestionó la reforma electoral del Gobierno: \"Quieren cambiar las reglas a su medida\" - Diario Nuevo Día",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ0d0YTlQVEVVeDUwSERlNndPRU1pNDBtUW51b0wweDRSeWVsc1pYLUNKUDNkUVQwWGc2VWpKT0Q4aFdzdzZFRXJwblliUGZWWFE1WW1CeFlsaWtwcGR4cUN0aGMtcF9MZC1PeW5fZFN4aUF6Y09oMHVFSkhqOGFPckoxWktGTzRLRVk4czNoTlVoWHl2RmtVMEFBYi1yM2FodEdoMkY4ZXlXaXk4ODVXYlAxY1drS01Fd3JDMVBKNnB1SmRHUDlEWXFGWHZvampwdm9aaGRsWjFxajhPREdR?oc=5",
+          "source": "Diario Nuevo Día"
+        },
+        {
           "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
           "source": "EL PAÍS"
@@ -3034,21 +3134,6 @@
           "source": "El Financiero"
         },
         {
-          "title": "La consolidación de LLA en la Cámara de Diputados y lo que anticipa para el armado electoral de 2027 - Diario Neuquino",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeTVMRjFFSmxWM2pmZXhtWHAyMEJOR1locnFLbjJMbncteFcwS0lCZkVGSzVnbnZ6ODMyXzFjZF9YRk9ZcWFwMTVGdWZpM2Nzb1VrbHlNcDJmRWUtR1VHOHRWUElmQjhGYTdVZGswYTJWOV92ODZaczhsOEtGUVBHcXNTbmNHeU5aMnpwOFFFYUxPdkdQdUhkblhTNnNWQnlNYVV0dGZhYS1RdVozVERFajdDMjB5QUNNNXk1Y3UxZXh5NWx1dkhCQWE3QQ?oc=5",
-          "source": "Diario Neuquino"
-        },
-        {
-          "title": "Uno por uno: cómo votaron los diputados la Reforma Electoral que suspende las PASO - Diario El Día de La Plata",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFhPR0J3YXdOelR6ZVg4WHJGenMyWmVoMlNXeDl4RTU0YlVscGI5cUpXRVNiLUdZY3F5aEFhMmxUN3dMWXBQQlJON044ZmZZZHM5b1E4MjlfaWNjUzZZTTR6WFFTLVR0bFJCWHhldlpJRVBfWkt2d1drQUdMRHhxTkM3eGRIWHNSdGZKbXlONklMbVVsZDNHaks0N2tFcTd2djR1ZUhhSjJKbGNQMjZzckFfYmRyUThJU0xLUmQwYzl3S0EwMTVzSUhqalc2clZoQV9hMThXX0U2NDhGWDFPdWppUjVDTElGU2c?oc=5",
-          "source": "Diario El Día de La Plata"
-        },
-        {
-          "title": "Los bloques que ponen en juego la aprobación de la reforma electoral - Política Argentina",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXRDSi12UGZEaUFCclRjbkxCWW52VFRaTFF0ZGxVQUVTcnFPVnd3T1c3ZTRjYWhCUVZOLXdiWkF1c2pqLVhWaHhEQThwaEk4TkJDVHIxRW81d3JhQzgxd3MyTUk2VmlJRl9wNUFDYnQwdnNhUUE5MXFYOVc5dmdmRngySGNXLUE2QW0waXptVXQ3b0lPSU1UaERxRldRZXoyZkg5RVBxc3RValNYZjBNcWoxOVViUlNTR2NIUjYxbVEwXzg?oc=5",
-          "source": "Política Argentina"
-        },
-        {
           "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado - EL PAÍS",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDQybHdOQ2ZDVVZjOGtreGlNV2t4ZGxFVEhPdkV5VTZsMDV5Yl9LRXd3cVVBZFNROTYzNGN5eWpPdkd5X3I3U3BobW1rTUpZVENhaTRtWUdVRHNkaGxGU0o0dm5wbi1abFd3bXRYamhfVmlWbmx4Zmd6V2JhV003TGt4U1JZRGFWZEF3QjA5Mkxmell1R3l5R1htRWh0WkU5SS1qRWI3OWNOWU1OWkRwQ0ZEcjdjSFVRTWhLTXRVSko1M2xza201ZGNiVlpGV1FTNVh4enRyLUIwYUF3QjY1TkdJakJkUdIB-gFBVV95cUxOdXBOR29NT0pCZ0tuNFhxOXBFM0NyM0RrWjkwcHdQQTdjSGFKNllVSVdsdXkzZFJwQXRTTkxCR1NJTjdqUHNuMXp3RldOc0Y2bTdSaXd5MkNSR29US2w5cjI2RGEya215UUUxOFc0dXhJanJZWHM5TmV5OTJKbXVzOXlxb0gxeURVY252Zm10VUkzZGtiQUxES0VaQ0U5SWVmZ0ZHcjJscEJ2VU1jLWlVSjVZcFBpNEdyM01fZTdremlHdXJtY0tqT2FtUGdXZnR6M013dk9UaUdvdVZsTFdQYzVzUmZoVGZ0ZEZDOW44MDRnQzVoVFlFVTJB?oc=5",
           "source": "EL PAÍS"
@@ -3069,5 +3154,5 @@
     "abstencion": 0,
     "sin_info": 57
   },
-  "last_updated": "2026-12-26T16:49:44.811690"
+  "last_updated": "2026-12-26T20:41:28.908935"
 }
